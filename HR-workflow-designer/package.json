@@ -1,0 +1,22 @@
+{
+  "name": "hr-workflow-designer",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0",
+    "react-flow-renderer": "^11.0.0",
+    "axios": "^1.0.0",
+    "react-hook-form": "^7.0.0"
+  },
+  "devDependencies": {
+    "vite": "^5.0.0",
+    "typescript": "^5.0.0",
+    "msw": "^1.0.0"
+  }
+}
